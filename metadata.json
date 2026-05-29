@@ -1,0 +1,6 @@
+{
+  "name": "Jiji Estate",
+  "description": "A modern real estate marketplace to buy, sell, and rent properties in Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
